@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <div class="container text-center bg-gray-500 w-[600px] mx-auto mt-70 rounded p-5">
+        <h1 class="text-3xl text-white font-bold">Check Your City's Current Weather</h1>
+        <div class="input-container my-4">
+            <input type="text" id="city-input" placeholder="Enter city name" class="bg-gray-300 px-3 py-2 rounded focus:outline-none"/>
+            <button id="get-weather-btn" class="bg-blue-500 hover:bg-blue-800 transition-all duration-300 px-3 py-2 rounded text-white cursor-pointer">Get Weather</button>
+        </div>
+        <div id="weather-info" class="hidden">
+            <h2 id="city-name" class="text-xl font-bold text-white"></h2>
+            <p id="temperature" class="text-white"></p>
+            <p id="description" class="text-white"></p>
+        </div>
+        <p id="error-message" class="hidden text-white">City not found. Please try again.</p>
+    </div>
+    <script src="script.js"> </script>
+</body>
+
+</html>
